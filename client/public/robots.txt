@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /en/login
+Disallow: /fr/login
+Disallow: /pa/login
+Disallow: /en/dashboard
+Disallow: /fr/dashboard
+Disallow: /pa/dashboard
+
+Sitemap: https://lets-build-together.vercel.app/sitemap.xml

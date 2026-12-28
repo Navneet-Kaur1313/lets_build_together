@@ -1,0 +1,381 @@
+{
+  "brand": "Let's Build Together",
+  "brandAlt": "Construisons Ensemble",
+  "tagline": "Build • Renovate • Improve",
+  "regionBadge": "Serving Laval, Montreal & Greater Quebec",
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "gallery": "Gallery",
+    "quote": "Free Estimate",
+    "broker": "Broker Portal",
+    "contact": "Connect",
+    "login": "Owner Portal",
+    "dashboard": "Dashboard",
+    "call": "+1 647-713-1806"
+  },
+  "hero": {
+    "eyebrow": "Canadian Construction & Renovation Specialists",
+    "title": "Built for Canadian homes. Crafted to endure.",
+    "subtitle": "Construction, Renovation, Custom Cabinets & 24/7 Snow Removal across Laval and Montreal.",
+    "desc": "From structural framing and drywall finishing to bespoke kitchens, bathrooms, and reliable winter clearing — one accountable team, delivered on schedule and on budget.",
+    "cta": "Get Free Estimate",
+    "cta2": "Register as a Broker",
+    "ctaOwner": "Connect With Owner",
+    "brochure": "Services & Pricing Guide",
+    "stats": [
+      { "value": "250+", "label": "Projects Completed" },
+      { "value": "24/7", "label": "Snow & Urgent Dispatch" },
+      { "value": "100%", "label": "Transparent CAD Quotes" },
+      { "value": "3", "label": "Languages: EN · FR · PA" }
+    ]
+  },
+  "trust": {
+    "eyebrow": "Why Clients & Brokers Choose Us",
+    "title": "Quality built to Canadian standards",
+    "subtitle": "Clear communication, verified tradespeople, and dependable execution from first walkthrough to final handover.",
+    "items": [
+      {
+        "title": "Reliable & Accountable",
+        "desc": "Experienced, verified crew committed to clean job sites, punctual arrivals, and honest timelines."
+      },
+      {
+        "title": "Craftsmanship That Lasts",
+        "desc": "Durable materials and precision finishing engineered for Quebec's four-season climate."
+      },
+      {
+        "title": "Transparent Pricing",
+        "desc": "Detailed, no-surprise written estimates in CAD so homeowners and brokers can plan confidently."
+      },
+      {
+        "title": "Direct Owner Access",
+        "desc": "Speak directly with the business owner — no call centers, fast approvals, real accountability."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Build",
+    "title": "Full-service construction & maintenance",
+    "subtitle": "Residential and commercial solutions tailored for Laval, Montreal, and surrounding communities.",
+    "learnMore": "Request Estimate",
+    "list": [
+      {
+        "id": "construction",
+        "title": "Construction & Renovation",
+        "tag": "Structural",
+        "desc": "Complete residential and commercial builds, basement finishing, extensions, and turnkey remodels.",
+        "features": ["Home & condo renovations", "Commercial build-outs", "Permit-ready coordination"]
+      },
+      {
+        "id": "drywall",
+        "title": "Drywall & Framing",
+        "tag": "Interiors",
+        "desc": "Precision wood & steel framing, drywall installation, seamless taping, mudding, and paint-ready finishes.",
+        "features": ["Metal & wood framing", "Level-5 smooth finishing", "Acoustic & thermal insulation"]
+      },
+      {
+        "id": "kitchen",
+        "title": "Kitchen & Bathroom Renovation",
+        "tag": "Remodeling",
+        "desc": "Modern kitchens and spa-inspired bathrooms featuring quartz counters, porcelain tile, and quality fixtures.",
+        "features": ["Full layout redesign", "Waterproofing & tiling", "Lighting & fixture upgrades"]
+      },
+      {
+        "id": "cabinets",
+        "title": "Custom Cabinets & Carpentry",
+        "tag": "Millwork",
+        "desc": "Made-to-measure kitchen cabinetry, built-in wardrobes, vanities, and architectural finish carpentry.",
+        "features": ["Bespoke storage solutions", "Trim, doors & baseboards", "Durable Canadian hardware"]
+      },
+      {
+        "id": "snow",
+        "title": "24/7 Snow Removal",
+        "tag": "Winter Care",
+        "desc": "Dependable residential driveway and commercial lot clearing, walkway shoveling, and de-icing all winter.",
+        "features": ["24/7 storm dispatch", "Residential & commercial lots", "Salting & ice control"]
+      },
+      {
+        "id": "maintenance",
+        "title": "Commercial & Residential Maintenance",
+        "tag": "Upkeep",
+        "desc": "Preventive repairs, unit turnovers for landlords and brokers, decks, exterior touch-ups, and ongoing care.",
+        "features": ["Tenant turnover prep", "Seasonal inspections", "Fast repair response"]
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How It Works",
+    "title": "A smooth, transparent workflow",
+    "subtitle": "Designed so homeowners, investors, and brokers always know exactly what happens next.",
+    "steps": [
+      { "num": "01", "title": "Submit Request", "desc": "Share your project goals via our quote form, broker portal, or direct call with the owner." },
+      { "num": "02", "title": "Site Visit & Estimate", "desc": "We assess the space in Laval or Montreal and deliver a clear, itemized written quote in CAD." },
+      { "num": "03", "title": "Build & Update", "desc": "Our crew executes to high safety and finish standards with regular photo and schedule updates." },
+      { "num": "04", "title": "Final Walkthrough", "desc": "Joint inspection ensures every detail meets expectations before clean, on-time handover." }
+    ]
+  },
+  "brokerBanner": {
+    "eyebrow": "For Real Estate & Partner Brokers",
+    "title": "Partner with a contractor your clients can trust",
+    "desc": "Pre-listing renovations, post-inspection repairs, tenant turnovers, and fast closing timelines for OACIQ real estate brokers, mortgage advisors, and property managers across Greater Montreal.",
+    "cta": "Open New Broker Form",
+    "perks": [
+      "Priority 24-hour site assessments",
+      "Written estimates ready for buyers & sellers",
+      "Dedicated owner line for fast closings",
+      "Transparent referral coordination"
+    ]
+  },
+  "owner": {
+    "eyebrow": "Direct Line to Leadership",
+    "title": "Connect directly with the owner",
+    "subtitle": "Whether you're planning a home renovation, managing a commercial unit, or bringing a client as a broker — reach the owner directly.",
+    "name": "Mela Singh — Owner & Principal Contractor",
+    "company": "Let's Build Together — Laval & Montreal, QC",
+    "phoneLabel": "Direct Phone",
+    "emailLabel": "Email",
+    "whatsappLabel": "WhatsApp Chat",
+    "hoursLabel": "Availability",
+    "hoursValue": "Mon–Sat: 7:00 AM – 7:00 PM EST · 24/7 Snow & Urgent",
+    "areasLabel": "Service Areas",
+    "areasValue": "Laval, Montreal, Longueuil, Brossard, West Island, North Shore",
+    "callBtn": "Call Owner Now",
+    "whatsappBtn": "Message on WhatsApp",
+    "formTitle": "Send a Direct Message",
+    "formSubtitle": "Expect a personal reply within one business day."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Request a free estimate or send us your project details directly.",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "service": "Service Needed",
+    "message": "Tell us about your project...",
+    "send": "Send Message",
+    "sending": "Sending…",
+    "whatsapp": "Chat on WhatsApp",
+    "quick": "Quick Connect",
+    "successTitle": "Message sent!",
+    "successDesc": "Thank you for reaching out. The owner will follow up shortly."
+  },
+  "quotePage": {
+    "eyebrow": "Client Request Form",
+    "title": "Request a Free Estimate",
+    "subtitle": "Tell us about your construction, renovation, cabinet, or snow removal project. We respond within 24 hours.",
+    "sectionContact": "Your Details",
+    "sectionProject": "Project Specifications",
+    "propertyType": "Property Type",
+    "residential": "Residential",
+    "commercial": "Commercial",
+    "city": "City / Neighborhood",
+    "cityPlaceholder": "e.g., Laval, Downtown Montreal, Brossard",
+    "budget": "Estimated Budget (CAD)",
+    "budgetOptions": ["Under $2,500", "$2,500 – $10,000", "$10,000 – $30,000", "$30,000 – $75,000", "$75,000+", "Not sure yet"],
+    "timeline": "Preferred Timeline",
+    "timelineOptions": ["Urgent / ASAP", "Within 2 weeks", "1 – 2 months", "3+ months", "Seasonal contract"],
+    "selectService": "Select a service…",
+    "preferredLang": "Preferred Contact Language",
+    "submit": "Submit Free Estimate Request",
+    "sideTitle": "What happens next?",
+    "sidePoints": [
+      "Direct review by the owner — zero middlemen",
+      "Optional on-site visit in Laval or Montreal",
+      "Clear itemized quote in Canadian Dollars (CAD)",
+      "Zero obligation, 100% free consultation"
+    ]
+  },
+  "brokerPage": {
+    "eyebrow": "Broker & Partner Registration",
+    "title": "New Broker Form",
+    "subtitle": "Register as a real estate, mortgage, commercial, or property management partner to submit client referrals and get priority contractor support.",
+    "sectionBroker": "Broker Information",
+    "sectionPartner": "Partnership & Referral Details",
+    "brokerName": "Broker Full Name",
+    "brokerage": "Brokerage / Firm Name",
+    "license": "License Number (OACIQ / Provincial)",
+    "licensePlaceholder": "e.g., Q123456 (optional)",
+    "email": "Work Email",
+    "phone": "Direct Mobile Phone",
+    "brokerType": "Broker Category",
+    "brokerTypes": [
+      "Residential Real Estate Broker",
+      "Commercial Real Estate Broker",
+      "Mortgage Broker",
+      "Property Manager / Landlord Rep",
+      "Insurance / Claims Partner",
+      "Interior Designer / Architect"
+    ],
+    "requestType": "Purpose of Submission",
+    "requestTypes": [
+      "Register for ongoing partnership",
+      "Pre-listing renovation referral",
+      "Post-inspection repair quote",
+      "Tenant / unit turnover maintenance",
+      "Snow removal commercial contract"
+    ],
+    "clientArea": "Client / Property Area",
+    "clientAreaPlaceholder": "e.g., Chomedey, Laval or Plateau, Montreal",
+    "notes": "Project or Partnership Notes",
+    "notesPlaceholder": "Share client timeline, closing date, property details, or how you'd like to collaborate…",
+    "submit": "Submit Broker Registration",
+    "sideTitle": "Why Brokers Partner With Us",
+    "sidePoints": [
+      "Fast turnaround for tight closing dates",
+      "Trilingual client support (EN · FR · PA)",
+      "Professional invoicing & clear photo reports",
+      "Single point of contact directly with the owner"
+    ]
+  },
+  "galleryPage": {
+    "eyebrow": "Our Portfolio",
+    "title": "Selected Work Gallery",
+    "subtitle": "Explore recent construction, interior finishing, custom cabinetry, and seasonal winter care across Greater Montreal.",
+    "filters": {
+      "all": "All Work",
+      "construction": "Construction",
+      "interiors": "Kitchen & Bath",
+      "drywall": "Drywall & Framing",
+      "cabinets": "Custom Cabinets",
+      "snow": "Snow & Exterior"
+    },
+    "items": [
+      { "title": "Modern Home Addition", "category": "construction", "location": "Laval, QC", "desc": "Full exterior renovation with cedar siding, standing-seam roof, and architectural glazing." },
+      { "title": "Quartz Waterfall Kitchen", "category": "interiors", "location": "Montreal, QC", "desc": "Complete kitchen remodel featuring white oak cabinetry, quartz island, and matte black fixtures." },
+      { "title": "Structural Framing Build", "category": "construction", "location": "Laval, QC", "desc": "Precision timber and steel framing prepared for open-concept residential living." },
+      { "title": "Smooth Drywall & Lighting", "category": "drywall", "location": "Brossard, QC", "desc": "Level-5 drywall finishing with recessed ceiling lighting ready for designer paint." },
+      { "title": "Bespoke Walnut Millwork", "category": "cabinets", "location": "Westmount, QC", "desc": "Custom floor-to-ceiling built-in cabinetry with integrated warm LED lighting." },
+      { "title": "Spa Glass Bathroom", "category": "interiors", "location": "Chomedey, QC", "desc": "Walk-in frameless shower, porcelain stone tile, floating vanity, and backlit mirror." },
+      { "title": "24/7 Commercial Snow Clearing", "category": "snow", "location": "Laval & Montreal", "desc": "Rapid early-morning clearing for residential driveways and business parking lots." },
+      { "title": "Cedar Deck & Outdoor Living", "category": "snow", "location": "North Shore, QC", "desc": "Exterior deck upkeep, carpentry maintenance, and seasonal property preparation." }
+    ],
+    "ctaTitle": "Have a similar project in mind?",
+    "ctaBtn": "Get Your Free Estimate"
+  },
+  "thankYou": {
+    "eyebrow": "Submission Confirmed",
+    "title": "Thank you for reaching out!",
+    "subtitleQuote": "Your free estimate request has been received. Our owner will review your project details and contact you within 24 hours.",
+    "subtitleBroker": "Your broker registration has been received. Our owner will reach out shortly to confirm your partner account and priority line.",
+    "subtitleContact": "Your message has been delivered. We will get back to you promptly.",
+    "refLabel": "Reference ID",
+    "callOwner": "Call Owner Now",
+    "whatsapp": "Chat on WhatsApp",
+    "backHome": "Back to Home",
+    "noteDemo": "Saved locally in demo mode (connect the Node.js API to persist in MongoDB & send Gmail alerts)."
+  },
+  "loginPage": {
+    "eyebrow": "Owner & Admin Access",
+    "title": "Portal Sign In",
+    "subtitle": "Manage incoming client estimate requests, contact messages, and new broker registrations.",
+    "email": "Admin Email",
+    "password": "Password",
+    "submit": "Sign In",
+    "signingIn": "Signing in…",
+    "demoHint": "Local Demo Login:",
+    "demoBtn": "Use Demo Admin Mode",
+    "error": "Invalid credentials. Check your email/password or enter Demo Admin Mode."
+  },
+  "dashboard": {
+    "eyebrow": "Management Console",
+    "title": "Owner Command Center",
+    "subtitle": "Track client requests, broker partnerships, and follow-ups across English, French, and Punjabi submissions.",
+    "tabLeads": "Client Requests",
+    "tabBrokers": "Broker Forms",
+    "totalLeads": "Total Leads",
+    "newLeads": "New Requests",
+    "totalBrokers": "Partner Brokers",
+    "searchPlaceholder": "Search name, email, service, city…",
+    "exportCsv": "Export CSV",
+    "logout": "Sign Out",
+    "demoBanner": "Demo Mode Active — displaying live local submissions stored in this browser & synced when the Node.js API is running.",
+    "emptyLeads": "No client requests yet. Submit a quote form to see it appear here!",
+    "emptyBrokers": "No broker registrations yet. Submit the New Broker Form to see it appear here!",
+    "colsLead": ["Date", "Client", "Service", "Location / Budget", "Language", "Status"],
+    "colsBroker": ["Date", "Broker & Firm", "Category", "Purpose", "Language", "Status"],
+    "statuses": {
+      "new": "New",
+      "contacted": "Contacted",
+      "scheduled": "Scheduled",
+      "closed": "Closed"
+    }
+  },
+  "footer": {
+    "description": "Construction, renovation, custom cabinetry, and 24/7 snow removal proudly serving Laval, Montreal, and surrounding Quebec communities.",
+    "quickLinks": "Quick Links",
+    "servicesTitle": "Core Services",
+    "contactTitle": "Direct Contact",
+    "location": "Laval, Montreal & Surroundings, QC, Canada",
+    "rights": "All Rights Reserved",
+    "ownerPortal": "Owner Portal"
+  },
+  "compliance": {
+    "title": "Quebec & Canadian Compliance",
+    "badges": [
+      { "code": "RBQ", "title": "RBQ-Compliant Standards", "sub": "License # Ready (Update for Client)" },
+      { "code": "$2M", "title": "Liability Insurance", "sub": "Residential & Commercial Coverage" },
+      { "code": "CNESST", "title": "Safety Certified Crew", "sub": "Quebec Worksite Standards" },
+      { "code": "100%", "title": "Written CAD Warranty", "sub": "Itemized Quotes & Clean Handover" }
+    ]
+  },
+  "estimator": {
+    "eyebrow": "Interactive CAD Calculator",
+    "title": "Estimate your project budget instantly",
+    "subtitle": "Pick a service, approximate size, and finish level to see a realistic Laval & Montreal budget range in Canadian dollars.",
+    "serviceLabel": "Project Type",
+    "sizeLabel": "Approximate Size (sq. ft.)",
+    "finishLabel": "Finish Level",
+    "finishes": {
+      "standard": "Standard",
+      "premium": "Premium",
+      "custom": "Custom Architectural"
+    },
+    "priorityLabel": "Broker / Priority Closing Schedule (+10%)",
+    "services": {
+      "kitchen": "Kitchen Renovation",
+      "bathroom": "Bathroom Renovation",
+      "drywall": "Drywall & Framing",
+      "cabinets": "Custom Cabinets & Millwork",
+      "basement": "Full Basement / Renovation",
+      "snow": "Seasonal Snow Removal (Flat)"
+    },
+    "resultLabel": "Estimated Budget Range (CAD)",
+    "disclaimer": "Ballpark estimate for planning purposes only. Final pricing confirmed after a free on-site visit in Laval or Montreal.",
+    "cta": "Use This Estimate in Quote Form",
+    "includes": ["Materials & skilled labor", "Site protection & cleanup", "Written itemized quote before start"]
+  },
+  "testimonials": {
+    "eyebrow": "Client & Broker Reviews",
+    "title": "Trusted across Laval & Montreal",
+    "subtitle": "Real feedback from homeowners, commercial managers, and partner real estate brokers.",
+    "items": [
+      {
+        "name": "Jean-François Bélanger",
+        "role": "Homeowner · Chomedey, Laval",
+        "rating": 5,
+        "quote": "Our kitchen and drywall renovation came out spotless and right on schedule. Having direct access to the owner made every decision simple and stress-free."
+      },
+      {
+        "name": "Jaspreet Kaur Sidhu",
+        "role": "Commercial Property Owner · Montreal",
+        "rating": 5,
+        "quote": "Their 24/7 snow removal crew kept our plaza lot clear before every morning opening all winter. Communicating easily in Punjabi and English is a huge plus."
+      },
+      {
+        "name": "Camille Gagnon",
+        "role": "Real Estate Broker · North Shore",
+        "rating": 5,
+        "quote": "My go-to contractor for pre-listing touch-ups and post-inspection repairs. Fast written CAD quotes that help my buyers and sellers close with confidence."
+      }
+    ]
+  },
+  "uploads": {
+    "label": "Photos or Documents (Optional)",
+    "dropTitle": "Click to upload or drag & drop files",
+    "dropHint": "JPG, PNG, WEBP or PDF · Up to 4 files (max 5 MB each)",
+    "remove": "Remove",
+    "tooMany": "Maximum 4 files allowed.",
+    "tooLarge": "One or more files exceeded the 5 MB limit.",
+    "dashboardLabel": "Attachments"
+  }
+}

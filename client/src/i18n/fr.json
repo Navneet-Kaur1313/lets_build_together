@@ -1,0 +1,381 @@
+{
+  "brand": "Construisons Ensemble",
+  "brandAlt": "Let's Build Together",
+  "tagline": "Construire • Rénover • Améliorer",
+  "regionBadge": "Laval, Montréal et Grand Québec",
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "gallery": "Galerie",
+    "quote": "Estimation gratuite",
+    "broker": "Espace courtier",
+    "contact": "Contact",
+    "login": "Portail propriétaire",
+    "dashboard": "Tableau de bord",
+    "call": "+1 647-713-1806"
+  },
+  "hero": {
+    "eyebrow": "Spécialistes en construction et rénovation au Canada",
+    "title": "Conçu pour les maisons canadiennes. Bâti pour durer.",
+    "subtitle": "Construction, rénovation, armoires sur mesure et déneigement 24/7 à Laval et Montréal.",
+    "desc": "De la charpente et des cloisons sèches aux cuisines, salles de bain sur mesure et entretien hivernal fiable — une équipe responsable, dans les délais et le budget.",
+    "cta": "Estimation gratuite",
+    "cta2": "Inscription courtier",
+    "ctaOwner": "Joindre le propriétaire",
+    "brochure": "Guide services et tarifs",
+    "stats": [
+      { "value": "250+", "label": "Projets réalisés" },
+      { "value": "24/7", "label": "Déneigement et urgences" },
+      { "value": "100%", "label": "Soumissions CAD claires" },
+      { "value": "3", "label": "Langues : FR · EN · PA" }
+    ]
+  },
+  "trust": {
+    "eyebrow": "Pourquoi clients et courtiers nous choisissent",
+    "title": "Une qualité selon les normes canadiennes",
+    "subtitle": "Communication transparente, artisans vérifiés et exécution fiable de la première visite à la livraison finale.",
+    "items": [
+      {
+        "title": "Fiable et responsable",
+        "desc": "Équipe expérimentée et vérifiée, chantiers propres, ponctualité et échéanciers respectés."
+      },
+      {
+        "title": "Savoir-faire durable",
+        "desc": "Matériaux durables et finition soignée adaptés au climat quatre saisons du Québec."
+      },
+      {
+        "title": "Prix transparents",
+        "desc": "Estimations écrites détaillées en dollars canadiens (CAD), sans mauvaises surprises."
+      },
+      {
+        "title": "Accès direct au propriétaire",
+        "desc": "Parlez directement au propriétaire — aucun centre d'appels, décisions rapides et suivi réel."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Ce que nous bâtissons",
+    "title": "Construction et entretien clé en main",
+    "subtitle": "Solutions résidentielles et commerciales adaptées à Laval, Montréal et environs.",
+    "learnMore": "Demander une soumission",
+    "list": [
+      {
+        "id": "construction",
+        "title": "Construction et rénovation",
+        "tag": "Structure",
+        "desc": "Projets résidentiels et commerciaux complets, finition de sous-sol, agrandissements et rénovations clé en main.",
+        "features": ["Rénovation maison et condo", "Aménagement commercial", "Coordination conforme aux permis"]
+      },
+      {
+        "id": "drywall",
+        "title": "Cloisons sèches et charpente",
+        "tag": "Intérieur",
+        "desc": "Charpente en bois et métal, pose de gypse, tirage de joints et finition prête à peindre.",
+        "features": ["Charpente métal et bois", "Finition lisse niveau 5", "Isolation thermique et acoustique"]
+      },
+      {
+        "id": "kitchen",
+        "title": "Cuisine et salle de bain",
+        "tag": "Rénovation",
+        "desc": "Cuisines modernes et salles de bain élégantes avec comptoirs de quartz, céramique et robinetterie de qualité.",
+        "features": ["Refonte complète du plan", "Étanchéité et carrelage", "Éclairage et plomberie"]
+      },
+      {
+        "id": "cabinets",
+        "title": "Armoires sur mesure et ébénisterie",
+        "tag": "Menuiserie",
+        "desc": "Armoires de cuisine faites sur mesure, rangements intégrés, vanités et menuiserie de finition.",
+        "features": ["Rangements sur mesure", "Moulures, portes et plinthes", "Quincaillerie canadienne durable"]
+      },
+      {
+        "id": "snow",
+        "title": "Déneigement 24/7",
+        "tag": "Hiver",
+        "desc": "Déneigement fiable d'entrées résidentielles et stationnements commerciaux, pelletage et déglaçage tout l'hiver.",
+        "features": ["Intervention tempête 24/7", "Résidentiel et commercial", "Épandage de sel et glace"]
+      },
+      {
+        "id": "maintenance",
+        "title": "Entretien commercial et résidentiel",
+        "tag": "Suivi",
+        "desc": "Réparations préventives, remise en état entre locataires pour courtiers, terrasses et entretien continu.",
+        "features": ["Préparation entre locataires", "Inspections saisonnières", "Intervention rapide"]
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "Notre méthode",
+    "title": "Un processus fluide et transparent",
+    "subtitle": "Pensé pour que propriétaires, investisseurs et courtiers sachent toujours exactement où en est le projet.",
+    "steps": [
+      { "num": "01", "title": "Envoyer la demande", "desc": "Partagez vos besoins via le formulaire d'estimation, l'espace courtier ou un appel direct." },
+      { "num": "02", "title": "Visite et estimation", "desc": "Nous évaluons les lieux à Laval ou Montréal et remettons un devis écrit clair en CAD." },
+      { "num": "03", "title": "Exécution suivie", "desc": "Notre équipe travaille selon des normes élevées avec photos et mises à jour régulières." },
+      { "num": "04", "title": "Inspection finale", "desc": "Vérification conjointe de chaque détail avant une remise propre et ponctuelle." }
+    ]
+  },
+  "brokerBanner": {
+    "eyebrow": "Pour courtiers immobiliers et partenaires",
+    "title": "Un entrepreneur fiable pour vos clients",
+    "desc": "Rénovations avant mise en vente, réparations après inspection, remise en état locative et délais rapides pour les courtiers OACIQ, hypothécaires et gestionnaires immobiliers du Grand Montréal.",
+    "cta": "Ouvrir le formulaire courtier",
+    "perks": [
+      "Visites prioritaires en 24 heures",
+      "Estimations écrites prêtes pour acheteurs/vendeurs",
+      "Ligne directe propriétaire pour vos clôtures",
+      "Coordination transparente des références"
+    ]
+  },
+  "owner": {
+    "eyebrow": "Ligne directe avec la direction",
+    "title": "Parlez directement au propriétaire",
+    "subtitle": "Que vous planifiiez une rénovation, gériez un immeuble ou référiez un client comme courtier — joignez le propriétaire directement.",
+    "name": "Mela Singh — Propriétaire et entrepreneur principal",
+    "company": "Construisons Ensemble — Laval et Montréal, QC",
+    "phoneLabel": "Téléphone direct",
+    "emailLabel": "Courriel",
+    "whatsappLabel": "WhatsApp",
+    "hoursLabel": "Disponibilité",
+    "hoursValue": "Lun–Sam : 7 h à 19 h HNE · Déneigement 24/7",
+    "areasLabel": "Secteurs desservis",
+    "areasValue": "Laval, Montréal, Longueuil, Brossard, Ouest-de-l'Île, Rive-Nord",
+    "callBtn": "Appeler le propriétaire",
+    "whatsappBtn": "Écrire sur WhatsApp",
+    "formTitle": "Envoyer un message direct",
+    "formSubtitle": "Réponse personnelle en moins d'un jour ouvrable."
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Demandez une estimation gratuite ou envoyez-nous les détails de votre projet.",
+    "name": "Nom complet",
+    "email": "Adresse courriel",
+    "phone": "Numéro de téléphone",
+    "service": "Service souhaité",
+    "message": "Décrivez votre projet…",
+    "send": "Envoyer le message",
+    "sending": "Envoi en cours…",
+    "whatsapp": "Discuter sur WhatsApp",
+    "quick": "Connexion rapide",
+    "successTitle": "Message envoyé!",
+    "successDesc": "Merci de nous avoir contactés. Le propriétaire vous répondra rapidement."
+  },
+  "quotePage": {
+    "eyebrow": "Demande client",
+    "title": "Demander une estimation gratuite",
+    "subtitle": "Parlez-nous de votre projet de construction, rénovation, armoires ou déneigement. Réponse sous 24 heures.",
+    "sectionContact": "Vos coordonnées",
+    "sectionProject": "Détails du projet",
+    "propertyType": "Type de propriété",
+    "residential": "Résidentiel",
+    "commercial": "Commercial",
+    "city": "Ville / Quartier",
+    "cityPlaceholder": "ex. Laval, Centre-ville Montréal, Brossard",
+    "budget": "Budget estimé (CAD)",
+    "budgetOptions": ["Moins de 2 500 $", "2 500 $ – 10 000 $", "10 000 $ – 30 000 $", "30 000 $ – 75 000 $", "75 000 $ +", "Incertain pour l'instant"],
+    "timeline": "Échéancier souhaité",
+    "timelineOptions": ["Urgent / Dès que possible", "D'ici 2 semaines", "1 à 2 mois", "3 mois et plus", "Contrat saisonnier"],
+    "selectService": "Choisir un service…",
+    "preferredLang": "Langue de contact préférée",
+    "submit": "Soumettre la demande d'estimation",
+    "sideTitle": "Prochaines étapes",
+    "sidePoints": [
+      "Analyse directe par le propriétaire",
+      "Visite sur place offerte à Laval ou Montréal",
+      "Devis détaillé clair en dollars canadiens (CAD)",
+      "Sans engagement, consultation 100 % gratuite"
+    ]
+  },
+  "brokerPage": {
+    "eyebrow": "Inscription courtier et partenaire",
+    "title": "Nouveau formulaire courtier",
+    "subtitle": "Inscrivez-vous comme courtier immobilier, hypothécaire, commercial ou gestionnaire pour soumettre des références et profiter d'un service prioritaire.",
+    "sectionBroker": "Informations du courtier",
+    "sectionPartner": "Détails du partenariat / référence",
+    "brokerName": "Nom complet du courtier",
+    "brokerage": "Agence / Cabinet",
+    "license": "Numéro de permis (OACIQ / provincial)",
+    "licensePlaceholder": "ex. Q123456 (facultatif)",
+    "email": "Courriel professionnel",
+    "phone": "Téléphone cellulaire direct",
+    "brokerType": "Catégorie de courtier",
+    "brokerTypes": [
+      "Courtier immobilier résidentiel",
+      "Courtier immobilier commercial",
+      "Courtier hypothécaire",
+      "Gestionnaire immobilier / représentant",
+      "Partenaire assurance / sinistres",
+      "Designer d'intérieur / architecte"
+    ],
+    "requestType": "Objet de la demande",
+    "requestTypes": [
+      "Inscription pour partenariat continu",
+      "Rénovation avant mise en vente",
+      "Réparation après inspection",
+      "Remise en état locative",
+      "Contrat commercial de déneigement"
+    ],
+    "clientArea": "Secteur de la propriété / client",
+    "clientAreaPlaceholder": "ex. Chomedey, Laval ou Plateau, Montréal",
+    "notes": "Notes sur le projet ou partenariat",
+    "notesPlaceholder": "Date de clôture, délais, détails de l'immeuble ou mode de collaboration souhaité…",
+    "submit": "Soumettre l'inscription courtier",
+    "sideTitle": "Avantages partenaires",
+    "sidePoints": [
+      "Intervention rapide pour les dates de clôture",
+      "Soutien trilingue aux clients (FR · EN · PA)",
+      "Facturation professionnelle et rapports photo",
+      "Interlocuteur unique : le propriétaire"
+    ]
+  },
+  "galleryPage": {
+    "eyebrow": "Notre portfolio",
+    "title": "Galerie de réalisations",
+    "subtitle": "Découvrez nos projets récents de construction, finition intérieure, ébénisterie et déneigement dans le Grand Montréal.",
+    "filters": {
+      "all": "Tout voir",
+      "construction": "Construction",
+      "interiors": "Cuisine et bain",
+      "drywall": "Gypse et charpente",
+      "cabinets": "Armoires",
+      "snow": "Neige et extérieur"
+    },
+    "items": [
+      { "title": "Agrandissement résidentiel moderne", "category": "construction", "location": "Laval, QC", "desc": "Rénovation extérieure complète avec cèdre, toiture à joints debout et grande fenestration." },
+      { "title": "Cuisine îlot cascade quartz", "category": "interiors", "location": "Montréal, QC", "desc": "Rénovation complète avec armoires en chêne blanc, quartz et robinetterie noire mate." },
+      { "title": "Charpente structurelle", "category": "construction", "location": "Laval, QC", "desc": "Charpente bois et acier de précision prête pour un aménagement à aire ouverte." },
+      { "title": "Gypse lisse et éclairage encastré", "category": "drywall", "location": "Brossard, QC", "desc": "Finition de cloisons sèches niveau 5 prête pour la peinture architecturale." },
+      { "title": "Menuiserie en noyer sur mesure", "category": "cabinets", "location": "Westmount, QC", "desc": "Bibliothèques et armoires pleine hauteur avec éclairage DEL intégré." },
+      { "title": "Salle de bain spa en verre", "category": "interiors", "location": "Chomedey, QC", "desc": "Douche à l'italienne sans cadre, porcelaine grand format et vanité flottante." },
+      { "title": "Déneigement commercial 24/7", "category": "snow", "location": "Laval et Montréal", "desc": "Déblaiement matinal rapide d'entrées résidentielles et stationnements commerciaux." },
+      { "title": "Terrasse en cèdre et entretien", "category": "snow", "location": "Rive-Nord, QC", "desc": "Entretien extérieur, boiseries et préparation saisonnière de propriétés." }
+    ],
+    "ctaTitle": "Un projet similaire en tête?",
+    "ctaBtn": "Obtenir une estimation gratuite"
+  },
+  "thankYou": {
+    "eyebrow": "Confirmation reçue",
+    "title": "Merci de nous avoir contactés!",
+    "subtitleQuote": "Votre demande d'estimation gratuite a bien été reçue. Le propriétaire vous contactera sous 24 heures.",
+    "subtitleBroker": "Votre inscription courtier a bien été enregistrée. Le propriétaire communiquera avec vous pour confirmer votre compte partenaire.",
+    "subtitleContact": "Votre message a été transmis. Nous vous répondrons rapidement.",
+    "refLabel": "Numéro de référence",
+    "callOwner": "Appeler le propriétaire",
+    "whatsapp": "Discuter sur WhatsApp",
+    "backHome": "Retour à l'accueil",
+    "noteDemo": "Enregistré localement en mode démo (connectez l'API Node.js pour MongoDB et les alertes courriel)."
+  },
+  "loginPage": {
+    "eyebrow": "Accès propriétaire et admin",
+    "title": "Connexion au portail",
+    "subtitle": "Gérez les demandes d'estimation, messages directs et nouvelles inscriptions de courtiers.",
+    "email": "Courriel admin",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "signingIn": "Connexion…",
+    "demoHint": "Accès démo local :",
+    "demoBtn": "Entrer en mode démo admin",
+    "error": "Identifiants invalides. Vérifiez votre courriel/mot de passe ou utilisez le mode démo."
+  },
+  "dashboard": {
+    "eyebrow": "Console de gestion",
+    "title": "Centre de contrôle du propriétaire",
+    "subtitle": "Suivez les demandes clients, formulaires courtiers et relances en français, anglais et pendjabi.",
+    "tabLeads": "Demandes clients",
+    "tabBrokers": "Formulaires courtiers",
+    "totalLeads": "Total demandes",
+    "newLeads": "Nouvelles",
+    "totalBrokers": "Courtiers partenaires",
+    "searchPlaceholder": "Rechercher nom, courriel, service, ville…",
+    "exportCsv": "Exporter CSV",
+    "logout": "Déconnexion",
+    "demoBanner": "Mode démo actif — affiche les soumissions locales enregistrées et se synchronise dès que l'API Node.js est démarrée.",
+    "emptyLeads": "Aucune demande client pour le moment.",
+    "emptyBrokers": "Aucune inscription courtier pour le moment.",
+    "colsLead": ["Date", "Client", "Service", "Lieu / Budget", "Langue", "Statut"],
+    "colsBroker": ["Date", "Courtier et agence", "Catégorie", "Objet", "Langue", "Statut"],
+    "statuses": {
+      "new": "Nouveau",
+      "contacted": "Contacté",
+      "scheduled": "Planifié",
+      "closed": "Fermé"
+    }
+  },
+  "footer": {
+    "description": "Construction, rénovation, armoires sur mesure et déneigement 24/7 au service de Laval, Montréal et des environs.",
+    "quickLinks": "Liens rapides",
+    "servicesTitle": "Services principaux",
+    "contactTitle": "Contact direct",
+    "location": "Laval, Montréal et environs, QC, Canada",
+    "rights": "Tous droits réservés",
+    "ownerPortal": "Portail propriétaire"
+  },
+  "compliance": {
+    "title": "Conformité Québec et Canada",
+    "badges": [
+      { "code": "RBQ", "title": "Normes conformes RBQ", "sub": "N° de licence prêt à ajouter" },
+      { "code": "2 M$", "title": "Assurance responsabilité", "sub": "Couverture résidentielle et commerciale" },
+      { "code": "CNESST", "title": "Équipe axée sécurité", "sub": "Normes de chantier du Québec" },
+      { "code": "100%", "title": "Garantie écrite CAD", "sub": "Soumissions détaillées et remise propre" }
+    ]
+  },
+  "estimator": {
+    "eyebrow": "Calculateur CAD interactif",
+    "title": "Estimez votre budget instantanément",
+    "subtitle": "Choisissez un service, la superficie approximative et le niveau de finition pour voir une fourchette réaliste à Laval et Montréal.",
+    "serviceLabel": "Type de projet",
+    "sizeLabel": "Superficie approximative (pi²)",
+    "finishLabel": "Niveau de finition",
+    "finishes": {
+      "standard": "Standard",
+      "premium": "Supérieur",
+      "custom": "Sur mesure"
+    },
+    "priorityLabel": "Échéancier prioritaire courtier / clôture (+10 %)",
+    "services": {
+      "kitchen": "Rénovation de cuisine",
+      "bathroom": "Rénovation de salle de bain",
+      "drywall": "Gypse et charpente",
+      "cabinets": "Armoires et menuiserie sur mesure",
+      "basement": "Sous-sol complet / Rénovation",
+      "snow": "Déneigement saisonnier (Forfait)"
+    },
+    "resultLabel": "Fourchette budgétaire estimée (CAD)",
+    "disclaimer": "Estimation indicative à des fins de planification. Le prix final est confirmé après une visite gratuite sur place à Laval ou Montréal.",
+    "cta": "Envoyer cette estimation au formulaire",
+    "includes": ["Matériaux et main-d'œuvre qualifiée", "Protection et nettoyage du chantier", "Devis écrit détaillé avant le début"]
+  },
+  "testimonials": {
+    "eyebrow": "Avis clients et courtiers",
+    "title": "La confiance de Laval et Montréal",
+    "subtitle": "Témoignages de propriétaires, gestionnaires commerciaux et courtiers immobiliers partenaires.",
+    "items": [
+      {
+        "name": "Jean-François Bélanger",
+        "role": "Propriétaire · Chomedey, Laval",
+        "rating": 5,
+        "quote": "Notre cuisine et nos cloisons sèches ont été livrées impeccables et dans les délais. L'accès direct au propriétaire a rendu chaque étape simple."
+      },
+      {
+        "name": "Jaspreet Kaur Sidhu",
+        "role": "Propriétaire commercial · Montréal",
+        "rating": 5,
+        "quote": "Leur équipe de déneigement 24/7 gardait notre stationnement dégagé chaque matin d'hiver. Le service en français, anglais et pendjabi est exceptionnel."
+      },
+      {
+        "name": "Camille Gagnon",
+        "role": "Courtière immobilière · Rive-Nord",
+        "rating": 5,
+        "quote": "Mon entrepreneur de confiance pour les travaux avant mise en vente et après inspection. Devis CAD rapides qui facilitent nos clôtures."
+      }
+    ]
+  },
+  "uploads": {
+    "label": "Photos ou documents (facultatif)",
+    "dropTitle": "Cliquez ou glissez-déposez vos fichiers",
+    "dropHint": "JPG, PNG, WEBP ou PDF · Jusqu'à 4 fichiers (max 5 Mo chacun)",
+    "remove": "Retirer",
+    "tooMany": "Maximum 4 fichiers autorisés.",
+    "tooLarge": "Un ou plusieurs fichiers dépassent 5 Mo.",
+    "dashboardLabel": "Pièces jointes"
+  }
+}
