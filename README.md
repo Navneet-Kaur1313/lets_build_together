@@ -34,3 +34,5 @@ npm run dev
 
 - Update `server/.env` with your real `MONGO_URI`, `JWT_SECRET`, `MAIL_USER`, `MAIL_PASS` (Gmail App Password), and `CLIENT_URL` before deploying.
 - While `MONGO_URI` is left as a placeholder, the Node.js server automatically persists all submitted requests and broker forms in `server/data/` as JSON so your presentation and client demos work reliably offline or locally.
+# lets_build_together
+Let's Build Together website
